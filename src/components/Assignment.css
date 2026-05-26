@@ -1,0 +1,87 @@
+/* Bank-style solid colors (no gradients) */
+.bank-wrapper {
+    display: flex;
+    justify-content: center;
+    padding: 36px 16px;
+}
+
+.bank-card {
+    width: 580px;
+    background: #0b4b8f;
+    /* solid navy-blue */
+    color: #ffffff;
+    padding: 24px;
+    border-radius: 12px;
+    box-shadow: 0 8px 30px rgba(11, 75, 143, 0.15);
+    font-family: Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+}
+
+.bank-header {
+    margin-bottom: 12px;
+}
+
+.bank-title {
+    margin: 0;
+    font-size: 22px;
+    font-weight: 700;
+}
+
+.bank-sub {
+    margin: 4px 0 0;
+    font-size: 13px;
+    opacity: 0.95;
+}
+
+.account-area {
+    margin-top: 16px;
+}
+
+.account-label {
+    display: block;
+    font-size: 12px;
+    color: #e6f0ff;
+    margin-bottom: 8px;
+}
+
+.account-row {
+    display: flex;
+    gap: 12px;
+    align-items: center;
+}
+
+.account-input, .accountName {
+    flex: 1;
+    padding: 10px 12px;
+    border-radius: 8px;
+    border: none;
+    font-size: 16px;
+    background: #ffffff;
+    color: #0b4b8f;
+    outline: none;
+}
+
+.generate-btn {
+    background: #0073e6;
+    /* solid button color */
+    color: #fff;
+    border: none;
+    padding: 10px 14px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: 600;
+}
+
+.generate-btn:hover {
+    opacity: 0.95;
+}
+
+.account-banner {
+    margin-top: 16px;
+    background: #e6f4ff;
+    /* light solid background */
+    color: #0b4b8f;
+    padding: 12px;
+    border-radius: 8px;
+}
+
+/* keep everything solid and accessible—no gradients used */
